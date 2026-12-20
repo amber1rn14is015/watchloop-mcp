@@ -1,6 +1,14 @@
 # WatchLoop MCP Server
 
+[![Glama MCP Server Score](https://glama.ai/mcp/servers/amber1rn14is015/watchloop-mcp/badges/score.svg)](https://glama.ai/mcp/servers/amber1rn14is015/watchloop-mcp)
+[![npm version](https://img.shields.io/npm/v/watchloop-mcp.svg)](https://www.npmjs.com/package/watchloop-mcp)
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.amber1rn14is015%2Fwatchloop--mcp-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.amber1rn14is015/watchloop-mcp)
+
 Official Model Context Protocol (MCP) server for [WatchLoop](https://watchloop.live) — manage dead-man's-switch heartbeat loops and scheduled cron jobs directly from Claude Desktop, Cursor, Claude Code, VS Code, and other MCP-compatible AI assistants.
+
+- **Glama Directory:** [WatchLoop on Glama](https://glama.ai/mcp/servers/amber1rn14is015/watchloop-mcp)
+- **Official MCP Registry:** [io.github.amber1rn14is015/watchloop-mcp](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.amber1rn14is015/watchloop-mcp)
+- **npm Package:** [watchloop-mcp](https://www.npmjs.com/package/watchloop-mcp)
 
 ## Features
 
