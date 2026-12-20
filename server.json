@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.amber1rn14is015/watchloop-mcp",
+  "description": "Manage WatchLoop dead-man's-switch heartbeat loops and scheduled cron jobs via MCP.",
+  "repository": {
+    "url": "https://github.com/amber1rn14is015/watchloop-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "watchloop-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "WATCHLOOP_API_KEY",
+          "description": "WatchLoop API key (starts with wl_), generated in Settings -> API keys at https://watchloop.live.",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        },
+        {
+          "name": "WATCHLOOP_API_URL",
+          "description": "Optional override for the WatchLoop MCP endpoint (defaults to https://watchloop.live/api/mcp).",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "watchloop-mcp",
+  "version": "1.0.0",
+  "description": "Official MCP server for WatchLoop — manage dead-man's-switch heartbeat loops and scheduled cron jobs from AI assistants.",
+  "mcpName": "io.github.amber1rn14is015/watchloop-mcp",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "watchloop-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('dist/index.js', 0o755)\"",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test/handshake.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "watchloop",
+    "cron",
+    "heartbeat",
+    "dead-mans-switch",
+    "monitoring"
+  ],
+  "author": "WatchLoop <hello@watchloop.live>",
+  "license": "MIT",
+  "homepage": "https://watchloop.live/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amber1rn14is015/watchloop-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amber1rn14is015/watchloop-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
